@@ -1,12 +1,13 @@
 @echo off
 set "CONDA_ENV=HydroSOS"
 set "SCRIPTS_DIR=python_scripts"
+set "DEFAULT_FOLDER=waterbalance/balance_hidrico_regional/output_modelo/esp"
 
 cd /d "%~dp0"
 
 :: 1. Mensaje de bienvenida dinamico
 echo ========================================================
-echo       GENERACION DE GRAFICOS Y TERCILES ESP (N2)
+echo       GENERACION DE GRAFICOS Y TERCILES PERSPECTIVAS (N2)
 echo                       HYDROSOS
 echo ========================================================
 echo   Entorno Conda : %CONDA_ENV%
@@ -19,6 +20,17 @@ set /p "codcuenca_n2=Ingrese el codigo cuenca nivel 2 que desea graficar: "
 echo.
 set /p "end_date=Ingrese fecha de analisis (YYYY-MM-01): "
 echo.
+echo Ruta por defecto (relativa a la raiz del proyecto): %DEFAULT_FOLDER%
+set /p "forecast_folder=Ingrese la ruta de salidas del modelo (Enter para defecto): "
+if "%forecast_folder%"=="" set "forecast_folder=%DEFAULT_FOLDER%"
+echo.
+
+:: Limpiar comillas si el usuario arrastro la carpeta a la consola
+set "forecast_folder=%forecast_folder:"=%"
+
+:: Quitar barra final (\ o /) para evitar que \" escape las comillas en Python
+if "%forecast_folder:~-1%"=="\" set "forecast_folder=%forecast_folder:~0,-1%"
+if "%forecast_folder:~-1%"=="/" set "forecast_folder=%forecast_folder:~0,-1%"
 
 :: 3. Activacion de Conda (PATH o busqueda local portable)
 call conda activate %CONDA_ENV% 2>nul
@@ -44,7 +56,7 @@ echo.
 
 :: 4. Ejecucion de la cadena de scripts
 echo [1/2] Generando graficos para el pronostico hidrologico...
-python "%SCRIPTS_DIR%\plot_esp_codcuenca_n2.py" "%codcuenca_n2%" "%end_date%"
+python "%SCRIPTS_DIR%\plot_outlook_codcuenca_n2.py" "%codcuenca_n2%" "%end_date%" "%forecast_folder%"
 if %errorlevel% neq 0 (
     echo [ERROR] Fallo la generacion de graficos de la cuenca %codcuenca_n2%.
     pause
@@ -52,10 +64,10 @@ if %errorlevel% neq 0 (
 )
 echo.
 
-echo [2/2] Calculando terciles ESP...
-python "%SCRIPTS_DIR%\compute_esp_terciles.py" "%end_date%" "%codcuenca_n2%"
+echo [2/2] Calculando terciles perspectivas...
+python "%SCRIPTS_DIR%\compute_outlook_terciles.py" "%end_date%" "%codcuenca_n2%" "%forecast_folder%"
 if %errorlevel% neq 0 (
-    echo [ERROR] Fallo el calculo de terciles ESP.
+    echo [ERROR] Fallo el calculo de terciles perspectivas.
     pause
     exit /b %errorlevel%
 )
@@ -66,6 +78,7 @@ echo ========================================================
 echo                 PROCESO FINALIZADO
 echo ========================================================
 echo Graficos y terciles procesados para cuenca: %codcuenca_n2%
-echo Fecha de corte: %end_date%
+echo Fecha de corte : %end_date%
+echo Carpeta salidas: %forecast_folder%
 echo ========================================================
 pause
