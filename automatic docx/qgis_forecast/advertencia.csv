@@ -12,19 +12,19 @@ RÍO URUGUAY entre Río Negro y Río de la Plata,1,19,MEDIO
 RÍO URUGUAY hasta Bella Unión,1,111,ALTO
 RIO URUGUAY desde Salto Grande hasta RÍO NEGRO,1,112,ALTO
 RIO URUGUAY desde RÍO NEGRO hasta RÍO DE LA PLATA,1,113,ALTO
-RÍO DE LA PLATA entre Río Uruguay y Río San Juan,2,20,BAJA
-RÍO SAN JUAN,2,21,BAJA
-RÍO DE LA PLATA entre Río San Juan y Río Rosario,2,22,BAJA
-RÍO ROSARIO,2,23,BAJA
-RÍO DE LA PLATA entre Río Rosario y Río Santa Lucía,2,24,BAJA
-RÍO DE LA PLATA entre Río Santa Lucía y Ao. PANDO,2,26,BAJA
-RÍO DE LA PLATA entre Ao. Pando y Ao. Solís Grande,2,27,BAJA
-Ao. SOLÍS GRANDE,2,28,BAJA
-RÍO DE LA PLATA entre Ao. Solís Grande y Punta Del Este,2,29,BAJA
-OCÉANO ATLÁNTICO entre Punta del Este y Ao. MALDONADO,3,30,NO
-OCÉANO ATLÁNTICO entre Ao. Maldonado y LAGUNA DE ROCHA,3,31,NO
-OCÉANO ATLÁNTICO entre Laguna de Rocha y Ao. VALIZAS,3,32,NO
-OCÉANO ATLÁNTICO entre Ao. Valizas y Ao. CHUY,3,33,NO
+RÍO DE LA PLATA entre Río Uruguay y Río San Juan,2,20,MEDIO
+RÍO SAN JUAN,2,21,MEDIO
+RÍO DE LA PLATA entre Río San Juan y Río Rosario,2,22,MEDIO
+RÍO ROSARIO,2,23,MEDIO
+RÍO DE LA PLATA entre Río Rosario y Río Santa Lucía,2,24,MEDIO
+RÍO DE LA PLATA entre Río Santa Lucía y Ao. PANDO,2,26,MEDIO
+RÍO DE LA PLATA entre Ao. Pando y Ao. Solís Grande,2,27,MEDIO
+Ao. SOLÍS GRANDE,2,28,MEDIO
+RÍO DE LA PLATA entre Ao. Solís Grande y Punta Del Este,2,29,MEDIO
+OCÉANO ATLÁNTICO entre Punta del Este y Ao. MALDONADO,3,30,MEDIO
+OCÉANO ATLÁNTICO entre Ao. Maldonado y LAGUNA DE ROCHA,3,31,MEDIO
+OCÉANO ATLÁNTICO entre Laguna de Rocha y Ao. VALIZAS,3,32,MEDIO
+OCÉANO ATLÁNTICO entre Ao. Valizas y Ao. CHUY,3,33,MEDIO
 LAGUNA MERÍN entre Río Yaguarón y Río Tacuarí,4,40,ALTO
 RÍO TACUARÍ,4,41,ALTO
 LAGUNA MERÍN entre Río Tacuarí y Río Cebollatí,4,42,ALTO
