@@ -97,6 +97,12 @@
         "aviso": 3.32,
         "seguridad": 7.40
       }
+    },
+    "Los Candiles": {
+      "locationIds": "132.0",
+      "parameterIds": "H.obs",
+      "moduleInstanceIds": "ImportDINAGUA",
+      "cursoObservado": "Río San José"
     }
   },
   "rio uruguay": {
@@ -175,6 +181,12 @@
       "locationIds": "88260000",
       "parameterIds": "H.obs",
       "moduleInstanceIds": "ImportANA",
+      "cursoObservado": "Río Yaguarón"
+    },
+    "Jaguarão": {
+      "locationIds": "DCRS-00115",
+      "parameterIds": "H.obs",
+      "moduleInstanceIds": "ImportDCRS",
       "cursoObservado": "Río Yaguarón"
     }
   }
