@@ -42,6 +42,7 @@ titulo = sheet.range('C9').value
 fecha_emision = fecha_emision.strftime('%A, %d de %B de %Y').encode('latin-1').decode('utf-8')
 fecha_ayer = fecha_ayer.strftime('%A, %d de %B de %Y').encode('latin-1').decode('utf-8')
 fecha_anteayer = fecha_anteayer.strftime('%A, %d de %B de %Y').encode('latin-1').decode('utf-8')
+fecha_advertencia = sheet.range('C3').value.strftime('%d de %B de %Y').encode('latin-1').decode('utf-8')
 
 fecha_pronos1 = fecha_pronos1.strftime('%A, %d de %B de %Y').encode('latin-1').decode('utf-8')
 fecha_pronos2 = fecha_pronos2.strftime('%A, %d de %B de %Y').encode('latin-1').decode('utf-8')
@@ -76,6 +77,7 @@ context = {
     'fecha_emision': fecha_emision,
     'fecha_48': fecha_ayer,
     'fecha_72': fecha_anteayer,
+    'fecha_advertencia': fecha_advertencia,
     'fecha_pronos_24': fecha_pronos1,
     'fecha_pronos_48': fecha_pronos2,
     'fecha_pronos_72': fecha_pronos3,
